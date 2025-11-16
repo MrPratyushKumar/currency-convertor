@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* custom classes */
+@layer utilities {
+  .animate-spin-slow {
+    animation: spin 6s linear infinite;
+  }
+}
+
+/* cinematic helpers */
+.flag-glow {
+  box-shadow: 0 6px 30px rgba(99,102,241,0.18), 0 2px 8px rgba(59,130,246,0.08);
+}
+
+/* globe / drop shadow helpers */
+.globe-outer {
+  filter: drop-shadow(0 18px 60px rgba(0,0,0,0.45));
+}
+
+/* extra keyframes (if needed) */
+@keyframes floatLarge {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-18px); }
+  100% { transform: translateY(0); }
+}
